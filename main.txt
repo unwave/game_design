@@ -7,3 +7,8 @@ player is never deprived from the controlling his character if it is not imposed
 all the items in the game should be either not added or have at least one meaningful interaction
 	eg no set dressing and decorations for the sake of it
 	all objects must be physical and intractable
+
+there should be no possibility for save scumming
+	if there is some king of time travel/world restoring feature it should exist into the game world as an intrinsic part for it
+		the game characters should be aware of that phenomenon and act accordingly (eg TimeShift)
+	there should not be a UI for save/load not a need for that in the gameplay terms
