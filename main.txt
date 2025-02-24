@@ -1,0 +1,9 @@
+no progress lost
+	the state of the game world always goes forward, the death of the player's controlled character should be a part of the gameplay
+
+player is never deprived from the controlling his character if it is not imposed by the element of the gameplay, eg cannot run if the legs are broken
+	no cutscenes taking controls from the player
+	
+all the items in the game should be either not added or have at least one meaningful interaction
+	eg no set dressing and decorations for the sake of it
+	all objects must be physical and intractable
