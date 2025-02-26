@@ -12,3 +12,6 @@ there should be no possibility for save scumming
 	if there is some king of time travel/world restoring feature it should exist into the game world as an intrinsic part for it
 		the game characters should be aware of that phenomenon and act accordingly (eg TimeShift)
 	there should not be a UI for save/load not a need for that in the gameplay terms
+
+if the game has areas that in any way are perceived as possible to access, it must at some point be so
+	if in the course of the current version of the game the areas are not accessible they should be either made accessible or be deleted
