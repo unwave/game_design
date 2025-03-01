@@ -3,15 +3,19 @@ no progress lost
 
 player is never deprived from the controlling his character if it is not imposed by the element of the gameplay, eg cannot run if the legs are broken
 	no cutscenes taking controls from the player
-	
+
 all the items in the game should be either not added or have at least one meaningful interaction
 	eg no set dressing and decorations for the sake of it
-	all objects must be physical and intractable
+	all objects must be physical and interactable
 
 there should be no possibility for save scumming
-	if there is some king of time travel/world restoring feature it should exist into the game world as an intrinsic part for it
+	if there is a some kind of time travel/world restoring feature it should exist inside the game world as an intrinsic part of it
 		the game characters should be aware of that phenomenon and act accordingly (eg TimeShift)
-	there should not be a UI for save/load not a need for that in the gameplay terms
+	there should not be a UI for save/load nor a need for that in the gameplay terms
 
 if the game has areas that in any way are perceived as possible to access, it must at some point be so
 	if in the course of the current version of the game the areas are not accessible they should be either made accessible or be deleted
+
+there should be no narrative setups shown outside of you controlling a character
+	no starting titles, intro cutscenes, voice overs, etc, introducing you into the game world that are not a part of the world
+	e.g. deus ex 1 has a spoiler cutscene in the beginning about the whole conspiracy that you meant to unveil yourself, and could not have witness
