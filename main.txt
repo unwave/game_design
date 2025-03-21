@@ -19,3 +19,21 @@ if the game has areas that in any way are perceived as possible to access, it mu
 there should be no narrative setups shown outside of you controlling a character
 	no starting titles, intro cutscenes, voice overs, etc, introducing you into the game world that are not a part of the world
 	e.g. deus ex 1 has a spoiler cutscene in the beginning about the whole conspiracy that you meant to unveil yourself, and could not have witness
+
+the game should have a goal
+	the game should have an understood and purposely implemented goal achieving which you, by any means, can say you beat the game
+	if the game does not define explicit goals and is open-ended it should provide for a self-defined goals to be tangible and gameplay based
+	the goal should not be a treadmill, an endless grind-fest or competitive ladders
+
+the game should have as little meta-rules as possible
+	if the game "tells" you to go search a min-max strategy, a community wiki or a walkthrough to enjoy it — you have a design issue to solve
+		all the complexity and depth and the benefits of that should be obviously discover-able through the gameplay itself
+	if any meta-rules can be identified and not have yet been addressed by the gameplay logic they should be easily accessible within the game
+		e.g. "don't waist your time on collecting X they are worthless", "there is a bug with X that prevent you from getting Y, do not proceed", "if you not perform X at place Y your further progress will be impaired" above all the TOS and rules
+	if the game implies a community driven exploration and problem solving then the means for that should be a part of the gameplay loop
+
+the game should not be a job
+	the game should not expect you to spent N amount of time on it regularly
+	the game should not expect you to be playing it at X date to get anything
+	the game should not expect you to have anything at any point that is required to continue playing it
+	the game should not be designed to give any benefits to anyone who is monitoring any events, updates or news about the game
