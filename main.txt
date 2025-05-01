@@ -3,6 +3,7 @@ no progress lost
 
 player is never deprived from the controlling his character if it is not imposed by the element of the gameplay, eg cannot run if the legs are broken
 	no cutscenes taking controls from the player
+	it is the result of the player's actions that leads to the loss of control over the character
 
 all the items in the game should be either not added or have at least one meaningful interaction
 	eg no set dressing and decorations for the sake of it
@@ -37,3 +38,6 @@ the game should not be a job
 	the game should not expect you to be playing it at X date to get anything
 	the game should not expect you to have anything at any point that is required to continue playing it
 	the game should not be designed to give any benefits to anyone who is monitoring any events, updates or news about the game
+
+an outcome of a gameplay situation should not be random value based
+	while games can have randomly generated values it is the player's skill and understood causality that defines the outcome
