@@ -1,18 +1,19 @@
 no progress lost
 	the state of the game world always goes forward, the death of the player's controlled character should be a part of the gameplay
 
-player is never deprived from the controlling his character if it is not imposed by the element of the gameplay, eg cannot run if the legs are broken
+player is never deprived from the controlling his character if it is not imposed by the element of the gameplay
+	e.g. cannot run if the legs are broken
 	no cutscenes taking controls from the player
 	it is the result of the player's actions that leads to the loss of control over the character
 
 all the items in the game should be either not added or have at least one meaningful interaction
-	eg no set dressing and decorations for the sake of it
+	e.g. no set dressing and decorations for the sake of it
 	all objects must be physical and interactable
 
 there should be no possibility for save scumming
 	if there is a some kind of time travel/world restoring feature it should exist inside the game world as an intrinsic part of it
-		the game characters should be aware of that phenomenon and act accordingly (eg TimeShift)
-	there should not be a UI for save/load nor a need for that in the gameplay terms
+		the game characters should be aware of that phenomenon and act accordingly (e.g. TimeShift)
+	a save/load UI should not be a part of a game loop
 
 if the game has areas that in any way are perceived as possible to access, it must at some point be so
 	if in the course of the current version of the game the areas are not accessible they should be either made accessible or be deleted
@@ -29,8 +30,8 @@ the game should have a goal
 the game should have as little meta-rules as possible
 	if the game "tells" you to go search a min-max strategy, a community wiki or a walkthrough to enjoy it — you have a design issue to solve
 		all the complexity and depth and the benefits of that should be obviously discover-able through the gameplay itself
-	if any meta-rules can be identified and not have yet been addressed by the gameplay logic they should be easily accessible within the game
-		e.g. "don't waist your time on collecting X they are worthless", "there is a bug with X that prevent you from getting Y, do not proceed", "if you not perform X at place Y your further progress will be impaired" above all the TOS and rules
+	if any meta-rules can be identified and not have yet been addressed by the gameplay logic they should be easily accessible
+		e.g. "don't waist your time on collecting X they are worthless", "there is a bug with X that prevent you from getting Y", "if you not perform X at place Y your further progress will be impaired"
 	if the game implies a community driven exploration and problem solving then the means for that should be a part of the gameplay loop
 
 the game should not be a job
@@ -39,5 +40,11 @@ the game should not be a job
 	the game should not expect you to have anything at any point that is required to continue playing it
 	the game should not be designed to give any benefits to anyone who is monitoring any events, updates or news about the game
 
-an outcome of a gameplay situation should not be random value based
-	while games can have randomly generated values it is the player's skill and understood causality that defines the outcome
+an outcome of a gameplay situation should not be a random value based
+	while games can have randomly generated values it is the player's skill and an understood causality that defines the outcome
+
+problem solving should not be a puzzle
+	you shouldn't be able to trace a designer's decision and what "you're supposed to do" 
+	solutions should come naturally and be grounded in the game world
+	the player's desire to solve a problem should be driven by his own motivation supported by the narrative and world-building
+	if there is a way to realistically solve a presented problem, but the game mechanics do not allow it to happen, this problem should be eliminated
