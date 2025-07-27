@@ -41,7 +41,7 @@ the game should not be a job
 	the game should not be designed to give any benefits to anyone who is monitoring any events, updates or news about the game
 
 an outcome of a gameplay situation should not be a random value based
-	while games can have randomly generated values it is the player's skill and an understood causality that defines the outcome
+	while games can have procedural generation, nondeterministic algorithms, or just floating point errors, it is the player's skill and an understood causality that define the outcome
 
 problem solving should not be a puzzle
 	you shouldn't be able to trace a designer's decision and what "you're supposed to do" 
