@@ -6,9 +6,9 @@ player is never deprived from the controlling his character if it is not imposed
 	no cutscenes taking controls from the player
 	it is the result of the player's actions that leads to the loss of control over the character
 
-all the items in the game should be either not added or have at least one meaningful interaction
-	e.g. no set dressing and decorations for the sake of it
-	all objects must be physical and interactable
+all the items in the game should have a role
+	avoid set dressing for the sake of it
+	objects are better to be physical and interactable rather than be a decoration
 
 there should be no possibility for save scumming
 	if there is a some kind of time travel/world restoring feature it should exist inside the game world as a tangible part of it
