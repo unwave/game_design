@@ -11,8 +11,9 @@ all the items in the game should be either not added or have at least one meanin
 	all objects must be physical and interactable
 
 there should be no possibility for save scumming
-	if there is a some kind of time travel/world restoring feature it should exist inside the game world as an intrinsic part of it
-		the game characters should be aware of that phenomenon and act accordingly (e.g. TimeShift)
+	if there is a some kind of time travel/world restoring feature it should exist inside the game world as a tangible part of it
+		the game characters can be aware of that phenomenon and act accordingly
+			e.g.: TimeShift, Life is Strange
 	a save/load UI should not be a part of a game loop
 
 if the game has areas that in any way are perceived as possible to access, it must at some point be so
